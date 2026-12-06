@@ -6,6 +6,7 @@ requires-python = ">=3.14"
 members = [
     "adventofcode",
     "day-01",
+    "day-02",
 ]
 
 [[package]]
@@ -17,3 +18,8 @@ source = { virtual = "." }
 name = "day-01"
 version = "2.0.0"
 source = { virtual = "2026/day_01" }
+
+[[package]]
+name = "day-02"
+version = "0.1.0"
+source = { virtual = "2026/day_02" }

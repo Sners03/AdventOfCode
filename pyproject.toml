@@ -9,4 +9,5 @@ dependencies = []
 [tool.uv.workspace]
 members = [
     "2026/day_01",
+    "2026/day_02",
 ]
