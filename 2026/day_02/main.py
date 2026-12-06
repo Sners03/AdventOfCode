@@ -19,9 +19,24 @@ def apply_instructions(instructions: str) -> int:
 
     return full_distance
 
+def rearrange_instructions(instructions: str) -> str:
+    rearranged_instructions = "r" * instructions.count("r")
+    for char in movement_pattern[:0:-1]:
+        rearranged_instructions += char * instructions.count(char)
+
+    return rearranged_instructions
+
+
 if __name__ == "__main__":
     input_data = read_input("input.txt")
-    #input_data = "vbgyor"
+    #input_data = "roygbvroygbvroygbv"
+
     full_distance = apply_instructions(input_data)
-    print(full_distance)
+    print(f"normale distance: {full_distance}")
+
+    rearranged_instructions = rearrange_instructions(input_data)
+    full_rearranged_distance = apply_instructions(rearranged_instructions)
+
+    print(f"rearranged distance: {full_rearranged_distance}")
+
 
