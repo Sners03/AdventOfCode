@@ -10,4 +10,5 @@ dependencies = []
 members = [
     "2026/day_01",
     "2026/day_02",
+    "2026/day_03",
 ]

@@ -7,6 +7,7 @@ members = [
     "adventofcode",
     "day-01",
     "day-02",
+    "day-03",
 ]
 
 [[package]]
@@ -23,3 +24,8 @@ source = { virtual = "2026/day_01" }
 name = "day-02"
 version = "0.1.0"
 source = { virtual = "2026/day_02" }
+
+[[package]]
+name = "day-03"
+version = "0.1.0"
+source = { virtual = "2026/day_03" }
